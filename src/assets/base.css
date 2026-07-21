@@ -1,0 +1,20 @@
+.container {
+  margin-top: 20px; /* ya no flex */
+}
+
+.productos, .carrito {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.producto, .item {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.img {
+  width: 50px;
+  height: 50px;
+  margin-right: 10px;
+}
